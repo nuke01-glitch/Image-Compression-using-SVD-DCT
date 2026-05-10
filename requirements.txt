@@ -4,3 +4,4 @@ pillow
 scipy
 matplotlib
 plotly
+scikit-image
